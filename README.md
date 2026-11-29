@@ -1,2 +1,9 @@
 # request-lab
-repo de practicas para pull request y envio de ramas en la nube
+
+Repositorio de práctica del bootcamp Java Full Stack de Generation México (CH71) para trabajar con **ramas remotas y pull requests**.
+
+## Qué se practicó
+- Crear ramas y subirlas a GitHub (`git push -u origin <rama>`).
+- Abrir, revisar y fusionar pull requests.
+
+**Herramientas:** Git · GitHub
